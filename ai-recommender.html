@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 專屬推薦室 - 聖誕選書店</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-brand">🎄 聖誕選書 🎁</div>
+        <div class="nav-links">
+            <a href="index.html">回首頁</a>
+            <a href="#ai-recommender" class="cta-link">AI 專屬推薦</a>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <section id="ai-recommender" class="recommender-card focus-card">
+            <h2>✨ 進入 AI 選書互動室 ✨</h2>
+            <p class="subtitle">回答兩個簡單問題，AI 為你點亮冬日閱讀清單。</p>
+            
+            <div id="question-1" class="question-block active">
+                <h3>步驟 1/2：你現在最想從閱讀中獲得什麼？</h3>
+                <div class="options">
+                    <button class="option-btn" data-choice="A" onclick="selectChoice('Q1', 'A')">A. 學習新技能、解決工作上的問題</button>
+                    <button class="option-btn" data-choice="B" onclick="selectChoice('Q1', 'B')">B. 暫時逃離現實、體驗不同的世界</button>
+                    <button class="option-btn" data-choice="C" onclick="selectChoice('Q1', 'C')">C. 深入思考、獲得心靈上的啟發與平靜</button>
+                </div>
+            </div>
+
+            <div id="question-2" class="question-block hidden">
+                <h3>步驟 2/2：你希望書的閱讀氛圍是？</h3>
+                <div class="options">
+                    <button class="option-btn" data-choice="I" onclick="selectChoice('Q2', 'I')">I. 輕鬆幽默，帶來歡笑和放鬆</button>
+                    <button class="option-btn" data-choice="II" onclick="selectChoice('Q2', 'II')">II. 嚴謹專業，充滿實用知識與分析</button>
+                    <button class="option-btn" data-choice="III" onclick="selectChoice('Q2', 'III')">III. 感性細膩，有深度刻畫的人物與情感</button>
+                </div>
+            </div>
+
+            <div id="result-display" class="result-block hidden">
+                </div>
+            
+            <button id="reset-btn" class="hidden" onclick="resetQuiz()">重新選書</button>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 聖誕復古選書店. 溫暖你的閱讀時光.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
